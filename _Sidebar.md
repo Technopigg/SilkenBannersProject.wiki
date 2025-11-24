@@ -18,6 +18,7 @@
 ---
 
 ## 🎭 Narrative
+- [Vision Statement] 
 - [Canon](Canon)
 - (Future) [Narrative Notes](Narrative-Notes)
 
