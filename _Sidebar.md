@@ -3,6 +3,7 @@
 ## 🔗 Navigation
 - [Home](Home)
 - [Design Fundamentals](Design-Fundamentals)
+- [Vision Statement](Vision-Statement)
 - [Canon](Canon)
 - [Team Values](Team-Values)
 - [Roadmap](Roadmap)
@@ -18,7 +19,7 @@
 ---
 
 ## 🎭 Narrative
-- [Vision Statement] 
+- [Vision Statement](Vision-Statement)
 - [Canon](Canon)
 - (Future) [Narrative Notes](Narrative-Notes)
 
@@ -26,4 +27,4 @@
 
 ## 🌐 Community
 - [Team Values](Team-Values)
-- (Future) Community Links / Discord
+- (Future) [Community Links / Discord]
