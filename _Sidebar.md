@@ -21,10 +21,10 @@
 ## 🎭 Narrative
 - [Vision Statement](Vision-Statement)
 - [Canon](Canon)
-- (Future) [Narrative Notes](Narrative-Notes)
+
 
 ---
 
 ## 🌐 Community
 - [Team Values](Team-Values)
-- (Future) [Community Links / Discord]
+- [Community Links / Discord]
