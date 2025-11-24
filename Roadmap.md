@@ -9,7 +9,8 @@ Contributors are encouraged to pick tasks aligned with their interests and skill
 ## Short-Term Goals (Early Prototype)
 - Establish core RTS mechanics (unit spawning, squad selection, movement).
 - Implement over‑the‑shoulder general combat prototype.
-- Create a hybrid mode system for seamless transition between RTS and third‑person views.
+- Implement a hybrid mode system for seamless transition between RTS and third‑person views.
+- Implement basic UI system.
 - Develop a spell system including:
   - Aura system  
   - Buff system  
@@ -23,7 +24,7 @@ Contributors are encouraged to pick tasks aligned with their interests and skill
 - Expand general abilities and squad tactics.
 - Introduce narrative encounters (e.g., *Crossing Five Passes*, *Three Visits to the Thatched Cottage*).
 - Add runtime tagging for Player and Enemy generals to streamline camera assignment.
-- Develop UI for squad management and battlefield overview.
+- Improve UI for squad management and battlefield overview.
 - Begin art pipeline with placeholder models, textures, and animations.
 
 ---
