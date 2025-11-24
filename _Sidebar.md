@@ -13,8 +13,8 @@
 
 ## 🛠 Development
 - [Contributing Guide](Contributing-Guide)
-- (Future) [Technical Setup](Technical-Setup)
-- (Future) [Art & Assets Guidelines](Art-Guidelines)
+- (TBA) [Technical Setup](Technical-Setup)
+- (TBA) [Art & Assets Guidelines](Art-Guidelines)
 
 ---
 
